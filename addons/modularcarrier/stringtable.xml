@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="emb">
+    <Package name="modularcarrier">
+        <Key ID="STR_emb_modularcarrier_empty_flecktarn">
+            <English>MOBAST (Flecktarn) Variant 9</English>
+            <German>MOBAST (Flecktarn) Variante 9</German>
+        </Key>
+        <Key ID="STR_emb_modularcarrier_empty_multitarn">
+            <English>MOBAST (Multitarn) Variant 9</English>
+            <German>MOBAST (Multitarn) Variante 9</German>
+        </Key>
+        <Key ID="STR_emb_modularcarrier_empty_tropentarn">
+            <English>MOBAST (Tropentarn) Variant 9</English>
+            <German>MOBAST (Tropentarn) Variante 9</German>
+        </Key>
+        <Key ID="STR_emb_modularcarrier_full_flecktarn">
+            <English>MOBAST (Flecktarn) Variant 7</English>
+            <German>MOBAST (Flecktarn) Variante 7</German>
+        </Key>
+        <Key ID="STR_emb_modularcarrier_full_multitarn">
+            <English>MOBAST (Multitarn) Variant 7</English>
+            <German>MOBAST (Multitarn) Variante 7</German>
+        </Key>
+        <Key ID="STR_emb_modularcarrier_full_tropentarn">
+            <English>MOBAST (Tropentarn) Variant 7</English>
+            <German>MOBAST (Tropentarn) Variante 7</German>
+        </Key>
+        <Key ID="STR_emb_modularcarrier_patrol_flecktarn">
+            <English>MOBAST (Flecktarn) Variant 8</English>
+            <German>MOBAST (Flecktarn) Variante 8</German>
+        </Key>
+        <Key ID="STR_emb_modularcarrier_patrol_multitarn">
+            <English>MOBAST (Multitarn) Variant 8</English>
+            <German>MOBAST (Multitarn) Variante 8</German>
+        </Key>
+        <Key ID="STR_emb_modularcarrier_patrol_tropentarn">
+            <English>MOBAST (Tropentarn) Variant 8</English>
+            <German>MOBAST (Tropentarn) Variante 8</German>
+        </Key>
+    </Package>
+</Project>
