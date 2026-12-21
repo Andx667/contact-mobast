@@ -6,6 +6,8 @@
 
 __Requires__ the [Contact](https://store.steampowered.com/app/1021790/Arma_3_Contact/) DLC of Arma 3. Nothing else.
 
+[Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3860425663)
+
 __Contact MOBAST__ recreates the Bundeswehr's modular vest system MOBAST with the Modular Carrier Vest of Arma 3's Contact DLC. It has 3 vests, each in Flecktarn, Tropentarn and Multitarn. It is an unofficial add-on and not made by Bohemia Interactive. Sister mod of [CUP MOBAST](https://github.com/Andx667/cup-mobast), which does the same with CUP's CIRAS.
 
 ## Features
