@@ -6,7 +6,7 @@ All notable changes to this project are documented in this file. The format is b
 
 ### Added
 
-* Helmet - Add the Gefechtshelm on Arma 3's Combat Helmet, with and without headset, in green, Flecktarn, Tropentarn and Multitarn by Andx
+* Helmet - Add the Gefechtshelm on Arma 3's Combat Helmet, with and without headset, in green, Flecktarn, Tropentarn and Multitarn (#2) by Andx
 
 ## [1.0.0] - 2026-12-21
 
