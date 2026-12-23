@@ -5,6 +5,7 @@ Python 3.12 with `numpy` and `pillow`, and Arma 3 Tools for `ImageToPAA` (set `A
 | Script | What it does |
 | --- | --- |
 | `make_modularcarrier.py [CAMO ...]` | Modular Carrier Vest: one sheet for all three models, plain carrier, everything attached to it in camouflage |
+| `make_helmet.py [green] [CAMO ...]` | The Gefechtshelm on Arma 3's Combat Helmet |
 | `make_logos.py` | Logo, icons and Workshop preview from `img/src/*.svg`, rendered with Microsoft Edge (set `EDGE` if it isn't in its default folder) |
 | `flecktarn.py` | The three patterns with their colours, and the painting functions all of them use. The same as in CUP MOBAST and RHS MOBAST: change all of them |
 | `paint.py` | Steingrau-Oliv, MOLLE rows, black and olive gear, the flag patch: taken from CUP MOBAST's `make_ciras.py` |

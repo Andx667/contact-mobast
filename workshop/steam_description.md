@@ -11,13 +11,14 @@ This is an unofficial add-on and not made by Bohemia Interactive.
 # Features
 
 - **MOBAST**: 3 vests on the Modular Carrier Vest, in the Bundeswehr's colours: carrier in plain Steingrau-Oliv (RAL 7013), cummerbund, pouches and armour pads in camouflage. With collar, shoulder and groin armour, with pouches, and the bare carrier
+- **Helmet**: the Bundeswehr's Gefechtshelm on Arma 3's Combat Helmet, with and without headset, in plain green, Flecktarn, Tropentarn and Multitarn
 - All camouflage is matched to BWMod's uniforms, and the same as in CUP MOBAST and RHS MOBAST
 - Every vest has armour level III. The more pouches a vest has, the more it carries and weighs
-- English and German names, an inventory picture for every vest
+- English and German names, an inventory picture for every vest and helmet
 
 You find them in the arsenal as "MOBAST", followed by the camouflage, Variant 7 to 9. They stay Contact content: players without the DLC get Arma's usual DLC restrictions for them.
 
-*Uniforms and helmets in the pictures are from [BWMod](https://steamcommunity.com/sharedfiles/filedetails/?id=1200127537) and not part of this mod.*
+*Uniforms in the pictures are from [BWMod](https://steamcommunity.com/sharedfiles/filedetails/?id=1200127537) and not part of this mod.*
 
 # Credits
 
